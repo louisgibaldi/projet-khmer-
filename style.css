@@ -1,0 +1,98 @@
+body { margin: 0; }
+
+html::-webkit-scrollbar { display: none; }
+
+html{
+  background-color: black;
+}
+.vertical {
+  height: 100vh;
+  overflow: hidden;         
+}
+
+.piste-v {
+  display: flex;
+  flex-direction: column;   
+}
+
+.panneau-v {
+  position: relative;
+  height: 100vh;
+  flex-shrink: 0;
+  overflow: hidden;          
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 5rem;
+}
+
+.fond2>img{
+  opacity: 0;
+}
+.panneau-v:nth-child(3) { background: rgb(248, 231, 0); }
+.panneau-v:nth-child(4) { background: aqua; }
+
+.fond1, .fond2 {
+  position: absolute;
+  inset: 0;                
+}
+
+.fond1> img ,.fond2 > img, .pb, .mt{
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;      
+  display: block;
+}
+
+.horizontal { overflow: hidden; }
+
+.piste {
+  display: flex;
+  width: max-content;       
+  position: relative;    
+}
+
+.panneau {
+  width: 100vw;
+  height: 100vh;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 5rem;
+}
+
+.panneau:nth-child(odd)  { background: rgb(248, 231, 0); }
+.panneau:nth-child(even) { background: aqua; }
+
+.personnage {
+  position: absolute;
+  top: calc(50% - 50px);
+  left: calc(50vw - 50px);
+  width: 100px;
+  height: 100px;
+  background-color: rgb(0, 255, 30);
+}
+
+.suite {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pb{
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.mt>img{
+  width: 40%;
+}
+
+.mt>img{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}

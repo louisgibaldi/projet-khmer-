@@ -36,9 +36,15 @@ debut.to(".fond1", { scale: 50, transformOrigin: "49.75% 75%", ease: "power2.in"
   .to(pisteV, { y: () => "-=" + window.innerHeight, duration:1})
   .to(".fond2>img", { opacity: 1, duration: 1 }, "-=0.3")
   .fromTo(".fond2", { transformOrigin: "90% 0%", scale:50}, { scale: 1, duration:5})
-  .fromTo(".pl", { yPercent: -100 }, { xPercent: 10, duration: 2})
+  .fromTo(".pl,.at", { yPercent: -100 }, { yPercent: 10, duration: 2})
   .fromTo(".pb", { xPercent: -100 }, { xPercent: 10, duration: 2})
-  .fromTo(".mt", { xPercent: -100 }, { xPercent: 0, duration: 2})
+  .fromTo(".mt", { xPercent: -250 }, { xPercent: -20, duration: 2})
+  .fromTo(".tt", { xPercent: 100}, { xPercent: -20, duration: 2})
+  .fromTo(".mt", { xPercent: 0},{ xPercent: 50, duration: 2})
+  .fromTo(".at", { yPercent: 0},{ yPercent: 50, duration: 2})
+  .fromTo(".mt", { xPercent: 50},{ xPercent: 0, duration: 2})
+ .to(".pl, .mt, .pb, .at, .tt", { rotation: 360, duration: 2 })
+
   .to( pisteV, { y: () =>  "-=" + window.innerHeight})
 
 

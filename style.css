@@ -37,7 +37,7 @@ html{
   inset: 0;                
 }
 
-.fond1> img ,.fond2 > img, .pb, .mt{
+.fond1> img ,.fond2 > img, .pb, .mt, .pl{
   width: 100vw;
   height: 100vh;
   object-fit: cover;      
@@ -87,12 +87,24 @@ html{
   left: 0;
 }
 
-.mt>img{
-  width: 40%;
-}
-
-.mt>img{
+.mt{
+    width: 30%;
   position: absolute;
   bottom: 0;
   left: 0;
 }
+
+.pl, .at{
+  width: 30%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.tt{
+  width: 30%;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+

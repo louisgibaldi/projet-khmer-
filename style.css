@@ -26,18 +26,18 @@ html{
   font-size: 5rem;
 }
 
-.fond2>img{
+.fond2>img,.fond3>img, .fond4>img {
   opacity: 0;
 }
-.panneau-v:nth-child(3) { background: rgb(248, 231, 0); }
+.panneau-v:nth-child(3) { background: rgb(255, 255, 255); }
 .panneau-v:nth-child(4) { background: aqua; }
 
-.fond1, .fond2 {
+.fond1, .fond2, .fond3, .fond4 {
   position: absolute;
   inset: 0;                
 }
 
-.fond1> img ,.fond2 > img, .pb, .mt, .pl{
+.fond1> img ,.fond2> img, .fond3> img, .fond4> img, .pb, .mt, .pl{
   width: 100vw;
   height: 100vh;
   object-fit: cover;      
@@ -107,4 +107,12 @@ html{
   bottom: 0;
   right: 0;
 }
+
+.tt2{
+  width: 30%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
 

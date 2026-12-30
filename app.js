@@ -44,9 +44,14 @@ debut.to(".fond1", { scale: 50, transformOrigin: "49.75% 75%", ease: "power2.in"
   .fromTo(".at", { yPercent: 0},{ yPercent: 50, duration: 2})
   .fromTo(".mt", { xPercent: 50},{ xPercent: 0, duration: 2})
  .to(".pl, .mt, .pb, .at, .tt", { rotation: 360, duration: 2 })
-
-  .to( pisteV, { y: () =>  "-=" + window.innerHeight})
-
+.to(".fond3>img", {opacity:1})
+ .to(".pl, .pb, .at, .tt, .fond2", { opacity: 0})
+.fromTo(".tt2", { xPercent: -250 }, { xPercent: -20, duration: 2})
+.to(".mt, .tt2", {opacity: 0})
+.to(".fond3", { scale: 50, transformOrigin: "73% 60%", ease: "power2.in", duration: 2 })
+.to( pisteV, { y: () =>  "-=" + window.innerHeight})
+ .to(".fond4>img", { opacity: 1, duration: 1 }, "-=0.3")
+ .fromTo(".fond4", { transformOrigin: "49.75% 75%", scale:50}, { scale: 1, duration:5})
 
 
 
